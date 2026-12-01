@@ -4,7 +4,9 @@
 
 I ship AI that runs on the device (iOS, Android and macOS apps), build routers that send each request to the right model, local or cloud, and measure both carefully, including when the answer is "this didn't help." MS CS at Northeastern (May 2027). Apple Swift Student Challenge 2026 winner.
 
-[Portfolio](https://sandeepvijayarao09.github.io) · [LinkedIn](https://www.linkedin.com/in/sandeepvijayarao/) · sandeepvijayarao09@gmail.com
+[Portfolio](https://sandeepvijayarao09.github.io) · [Evals portfolio](https://github.com/sandeepvijayarao09/evals-portfolio) · [LinkedIn](https://www.linkedin.com/in/sandeepvijayarao/) · sandeepvijayarao09@gmail.com
+
+Every system I build gets an evaluation study, with baselines, confidence intervals and limits, collected in **[evals-portfolio](https://github.com/sandeepvijayarao09/evals-portfolio)**. It covers 22 systems, and CI checks every reported number against its source repo.
 
 ---
 
