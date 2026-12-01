@@ -1,8 +1,8 @@
 # Sandeep Vijayarao
 
-**ML engineer working on on-device language models, and on the evaluations that show what actually works.**
+**Applied AI/ML engineer building products with Edge AI and AI routers, and the evaluations that show what actually works.**
 
-I train and fine-tune small models, run them on phones and laptops, and measure them carefully, including when the answer is "this didn't help." MS CS at Northeastern (May 2027). Apple Swift Student Challenge 2026 winner.
+I ship AI that runs on the device (iOS, Android and macOS apps), build routers that send each request to the right model, local or cloud, and measure both carefully, including when the answer is "this didn't help." MS CS at Northeastern (May 2027). Apple Swift Student Challenge 2026 winner.
 
 [Portfolio](https://sandeepvijayarao09.github.io) · [LinkedIn](https://www.linkedin.com/in/sandeepvijayarao/) · sandeepvijayarao09@gmail.com
 
