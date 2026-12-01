@@ -4,7 +4,7 @@
 
 I ship AI that runs on the device (iOS, Android and macOS apps), build routers that send each request to the right model, local or cloud, and measure both carefully, including when the answer is "this didn't help." MS CS at Northeastern (May 2027). Apple Swift Student Challenge 2026 winner.
 
-[Portfolio](https://sandeepvijayarao09.github.io) · [Evals portfolio](https://github.com/sandeepvijayarao09/evals-portfolio) · [LinkedIn](https://www.linkedin.com/in/sandeepvijayarao/) · sandeepvijayarao09@gmail.com
+[Portfolio](https://sandeepvijayarao.com) · [Evals portfolio](https://github.com/sandeepvijayarao09/evals-portfolio) · [LinkedIn](https://www.linkedin.com/in/sandeepvijayarao/) · sandeepvijayarao09@gmail.com
 
 Every system I build gets an evaluation study, with baselines, confidence intervals and limits, collected in **[evals-portfolio](https://github.com/sandeepvijayarao09/evals-portfolio)**. It covers 22 systems, and CI checks every reported number against its source repo.
 
@@ -28,7 +28,7 @@ Every system I build gets an evaluation study, with baselines, confidence interv
   - Chunking, RRF, multi-query, contextual retrieval and late interaction made no detectable difference.
 - **Method:** I checked the baseline (`bge-base`, 0.759) against a published figure before building anything on it. My first write-up said "seven of ten made it worse" from raw means; the significance tests showed most of that was noise, and I corrected it.
 - CRAG-style document grading scored 0.50 balanced accuracy, which is chance level.
-- `Python` `BEIR` `bge` `Qwen3` `cross-encoders` · [interactive guide](https://sandeepvijayarao09.github.io/RAG/)
+- `Python` `BEIR` `bge` `Qwen3` `cross-encoders` · [interactive guide](https://sandeepvijayarao.com/RAG/)
 
 **[Anu](https://github.com/sandeepvijayarao09/Anu-iOS)**: an on-device agent for iOS, and the Swift Student Challenge 2026 winner
 - Gemma 4 E4B runs locally through LiteRT.
