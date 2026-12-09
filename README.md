@@ -21,6 +21,15 @@ Every system I build gets an evaluation study, with baselines, confidence interv
 - **Method:** a held-out phrasing split, a train/test contamination gate, confidence intervals, paired McNemar tests, and a confirmation gate that kept the unsafe-execution rate at 0% for every model.
 - `PyTorch` `LoRA` `MLX` `Core ML` `App Intents`
 
+**[cu-env (`browser-computer-use-env`)](https://github.com/sandeepvijayarao09/browser-computer-use-env)**: a Gymnasium computer-use RL environment over a sandboxed headless browser
+- 7 sparse-reward web tasks (`login`, `checkout`, `wizard`, `inbox`, `orders_table`, `todo`, `scroll_find`) driving headless Chromium via Playwright with `800×600` RGB screenshots + viewport accessibility trees.
+- **Result (Wilson 95% CI):**
+  - Privileged oracle: 70/70 = 100% (95–100%).
+  - LLM agent (Claude Haiku, axtree only): 13/21 = 62% (41–79%).
+  - Scripted agent: 5/70 = 7% (3–16%); random: 0/70 = 0%.
+- **Method:** a CI-enforced validator runs 196 episodes across all 7 tasks (`35/35` solvable, `14/14` byte-identical replays on pixels + axtree, `0/140` successes across three reward-hacking probes) with strict `http://task.local/` route interception.
+- `Python` `Gymnasium` `Playwright` `Headless Chromium`
+
 **[RAG From Scratch](https://github.com/sandeepvijayarao09/rag-from-scratch)**: ten retrieval techniques, each measured on BEIR SciFact (nDCG@10)
 - **Result**, tested with paired bootstrap CIs (Holm-corrected) across three embedding models:
   - LLM query rewriting (HyDE, step-back, decomposition) made retrieval significantly worse, even with a 12B rewriter.
@@ -65,7 +74,7 @@ Every system I build gets an evaluation study, with baselines, confidence interv
 
 ### More projects
 
-**On-device apps**
+**On-device & native apps**
 
 | Project | What it is |
 |---|---|
@@ -73,6 +82,7 @@ Every system I build gets an evaluation study, with baselines, confidence interv
 | [Notova for iPhone and Mac](https://github.com/sandeepvijayarao09/notova-ios) | Records voice notes, then transcribes and summarizes them on the device (Apple Speech, Foundation Models, MLX Gemma) |
 | [Notova for Android](https://github.com/sandeepvijayarao09/notova-android) | The same app on Android, using Gemma 3n through LiteRT-LM and Gemini Nano |
 | [Autodoc](https://github.com/sandeepvijayarao09/Autodoc) | A macOS menu-bar app that keeps a running work log for each project, using a local Gemma vision model |
+| [TaxiApp](https://github.com/sandeepvijayarao09/TaxiApp) | Ride-hailing SwiftUI client with MapKit routing and a Vapor dispatch server with a type-safe ride state machine |
 
 **AI tools**
 
@@ -92,15 +102,18 @@ Every system I build gets an evaluation study, with baselines, confidence interv
 
 ## Open-source contributions
 
-**Merged (20):**
+**Merged (31):**
 - **apple/swift-collections** (11): fixed a double destroy in `UniqueDictionary.updateValue(forKey:with:)` ([#836](https://github.com/apple/swift-collections/pull/836)), `memoizedValue` returning another key's value ([#835](https://github.com/apple/swift-collections/pull/835)), an empty root left behind after root-key removal in sorted collections ([#829](https://github.com/apple/swift-collections/pull/829)), `BitSet(bitPattern:)` keeping sign-extension bits ([#846](https://github.com/apple/swift-collections/pull/846)), a `BitSet[members:]` trap on ranges ending at `Int.max` ([#847](https://github.com/apple/swift-collections/pull/847)), elements deinitialized when a `TrailingElements` initializer throws ([#848](https://github.com/apple/swift-collections/pull/848)) and a wrong `Rope` fast path for shared leaves ([#858](https://github.com/apple/swift-collections/pull/858)), plus [#838](https://github.com/apple/swift-collections/pull/838) and [#831](https://github.com/apple/swift-collections/pull/831). Also added differential fuzz tests for the hashed and sorted containers ([#837](https://github.com/apple/swift-collections/pull/837), [#839](https://github.com/apple/swift-collections/pull/839)).
+- **swiftlang/swift-subprocess** (9): fixed pipe FD leaks on creation failure ([#394](https://github.com/swiftlang/swift-subprocess/pull/394)) and `/dev/fd` fallback descriptor inheritance ([#396](https://github.com/swiftlang/swift-subprocess/pull/396)), reset child signal dispositions with `rt_sigaction` ([#395](https://github.com/swiftlang/swift-subprocess/pull/395)) and set child IDs via raw Linux syscalls ([#401](https://github.com/swiftlang/swift-subprocess/pull/401)), closed the Windows server pipe end on `CreateFileW` failure ([#402](https://github.com/swiftlang/swift-subprocess/pull/402)) and input writer on failure ([#391](https://github.com/swiftlang/swift-subprocess/pull/391)), preserved split UTF-16/UTF-32 code units across reads ([#399](https://github.com/swiftlang/swift-subprocess/pull/399)), avoided reserving the full output limit upfront ([#404](https://github.com/swiftlang/swift-subprocess/pull/404)), and documented `maxLineLength` separator accounting ([#400](https://github.com/swiftlang/swift-subprocess/pull/400)).
+- **google/adk-go** (2): ran tool callbacks for streaming tools ([#2485](https://github.com/google/adk-go/pull/2485)) and pinned panic-text isolation from the model ([#2487](https://github.com/google/adk-go/pull/2487)).
+- **google/agentmesh** (1): preserved content-filter stop reasons across the Anthropic boundary ([#1021](https://github.com/google/agentmesh/pull/1021)).
 - **ml-explore/mlx-swift**: fixed an `asMTLBuffer` crash on zero-size arrays ([#522](https://github.com/ml-explore/mlx-swift/pull/522)). **ml-explore/mlx-swift-lm**: fixed GLM-OCR on small images by matching `smart_resize` rounding ([#764](https://github.com/ml-explore/mlx-swift-lm/pull/764)).
 - **keras-team/keras**: removed a `UnitNormalization` graph break under `torch.compile` ([#24159](https://github.com/keras-team/keras/pull/24159)).
 - **tensorflow/tflite-micro**: int8 `SPACE_TO_BATCH_ND` padding now uses the output zero point ([#3973](https://github.com/tensorflow/tflite-micro/pull/3973)).
 - **huggingface/swift-jinja**: added the `capitalize` string method ([#112](https://github.com/huggingface/swift-jinja/pull/112)).
-- **NVIDIA/Personal-AI-Router** ([#199](https://github.com/NVIDIA/Personal-AI-Router/pull/199)), **google/adk-go** ([#2487](https://github.com/google/adk-go/pull/2487)), **aurelio-labs/semantic-router** ([#827](https://github.com/aurelio-labs/semantic-router/pull/827)) and **electrikmilk/cherri** ([#244](https://github.com/electrikmilk/cherri/pull/244)).
+- **NVIDIA/Personal-AI-Router** ([#199](https://github.com/NVIDIA/Personal-AI-Router/pull/199)), **aurelio-labs/semantic-router** ([#827](https://github.com/aurelio-labs/semantic-router/pull/827)) and **electrikmilk/cherri** ([#244](https://github.com/electrikmilk/cherri/pull/244)).
 
-**In review (23):** Apple (containerization, coremltools, swift-collections, swift-distributed-actors, swift-numerics), swiftlang/swift-subprocess, Google (adk-go, LiteRT, litert-torch), NVIDIA (auto-ontology, llm-router, Switchyard), LiteLLM and Argmax. [All PRs](https://github.com/pulls?q=is%3Apr+author%3Asandeepvijayarao09+-user%3Asandeepvijayarao09)
+**In review (33):** Apple (container, containerization, coremltools, swift-collections, swift-distributed-actors, swift-numerics), swiftlang/swift-subprocess, Google (adk-go, mcp-toolbox, mcp-security, LiteRT, litert-torch), A2A (a2a-python, a2a-js), NVIDIA (auto-ontology, llm-router, Switchyard), Microsoft (onnxruntime, onnxruntime-genai), LiteLLM and Argmax. [All PRs](https://github.com/pulls?q=is%3Apr+author%3Asandeepvijayarao09+-user%3Asandeepvijayarao09)
 
 ---
 
