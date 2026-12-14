@@ -30,13 +30,11 @@ Every system I build gets an evaluation study, with baselines, confidence interv
 - **Method:** a CI-enforced validator runs 196 episodes across all 7 tasks (`35/35` solvable, `14/14` byte-identical replays on pixels + axtree, `0/140` successes across three reward-hacking probes) with strict `http://task.local/` route interception.
 - `Python` `Gymnasium` `Playwright` `Headless Chromium`
 
-**[RAG From Scratch](https://github.com/sandeepvijayarao09/rag-from-scratch)**: ten retrieval techniques, each measured on BEIR SciFact (nDCG@10)
-- **Result**, tested with paired bootstrap CIs (Holm-corrected) across three embedding models:
-  - LLM query rewriting (HyDE, step-back, decomposition) made retrieval significantly worse, even with a 12B rewriter.
-  - A strong reranker made it significantly better: Qwen3-Reranker-4B, +0.044 on dense and +0.110 on BM25.
-  - Chunking, RRF, multi-query, contextual retrieval and late interaction made no detectable difference.
-- **Method:** I checked the baseline (`bge-base`, 0.759) against a published figure before building anything on it. My first write-up said "seven of ten made it worse" from raw means; the significance tests showed most of that was noise, and I corrected it.
-- CRAG-style document grading scored 0.50 balanced accuracy, which is chance level.
+**[RAG From Scratch](https://github.com/sandeepvijayarao09/rag-from-scratch)**: which RAG techniques actually improve retrieval? Ten measured on BEIR SciFact (nDCG@10), built from scratch with no frameworks
+- **Result:** a strong reranker is the clear win. Qwen3-Reranker-4B adds +0.110 on BM25 keyword search and +0.044 on dense retrieval, both significant.
+- **Method:** 300 test queries, paired bootstrap 95% CIs with Holm correction, three embedding models and three rerankers. I checked the baseline (`bge-base`, 0.759) against the published figure before building on it, and tuned anything tunable on the train split only.
+- **Other findings:** on this benchmark, LLM query rewriting (HyDE, step-back, decomposition) did not help and lowered nDCG@10; chunking, RRF, multi-query, contextual retrieval and late interaction made no detectable difference; CRAG-style document grading scored 0.50 balanced accuracy.
+- **Methodology note:** v2 re-tested every v1 result with paired statistics and corrected the conclusions that raw means had overstated.
 - `Python` `BEIR` `bge` `Qwen3` `cross-encoders` · [interactive guide](https://sandeepvijayarao.com/RAG/)
 
 **[Anu](https://github.com/sandeepvijayarao09/Anu-iOS)**: an on-device agent for iOS, and the Swift Student Challenge 2026 winner
