@@ -125,7 +125,7 @@ Every system I build gets an evaluation study, with baselines, confidence interv
 
 ## Experience
 
-**Work:** Open-source contributor (2026 – present) · Graduate Teaching Assistant, Computer Vision, Generative AI and HCI, Northeastern University San Jose (Sep 2025 – present) · AI Developer, Trominosoft, Hyderabad (Feb 2025 – Aug 2025) · Artificial Intelligence Intern, Infosys Springboard (Sep 2024 – Dec 2024) · Software Engineering Intern, Global Techno Solutions (Jan 2024 – Apr 2024)
+**Work:** Open-source contributor (2026 – present) · Graduate Teaching Assistant, Northeastern University San Jose (Jan 2026 – present): CV & Pattern Recognition (Jan–Apr 2026), Generative AI and HCI (May–Sep 2026), Computer Vision (Sep 2026 – present), HCI (Oct 2026 – present) · AI Developer, Trominosoft, Hyderabad (Feb 2025 – Aug 2025) · Artificial Intelligence Intern, Infosys Springboard (Sep 2024 – Dec 2024) · Software Engineering Intern, Global Techno Solutions (Jan 2024 – Apr 2024)
 
 **Community:** Core team and event facilitator, GDG Sunnyvale (2026 – present) · Organizer, *Zero to Agent: Oakland*, Vercel Community (Apr 2026) · Creator, ML/AI Zero to Hero (ongoing)
 
