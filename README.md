@@ -115,11 +115,18 @@ Every system I build gets an evaluation study, with baselines, confidence interv
 
 ---
 
-## Background
+## Research
 
-- **AI Developer, Trominosoft** (2025): LLM orchestration and retrieval services on GCP and Kubernetes
-- **Graduate TA, Northeastern** (Computer Vision, Generative AI)
-- **AI Intern, Infosys Springboard** (2024): quantized 7B-model serving with vLLM
-- **Publication:** co-author, *Real-Time Human Pose Estimation Using MediaPipe*, IEEE AISP 2024
+**Publication:** co-author, *Real-Time Human Pose Estimation Using Media-Pipe an Artificial Intelligence Applications in Health and Fitness*, IEEE AISP 2024 ([doi:10.1109/AISP61711.2024.10870725](https://doi.org/10.1109/AISP61711.2024.10870725))
+
+- **Brain–computer interfaces:** [neurorecursion](https://github.com/sandeepvijayarao09/neurorecursion) · [falcon-stability](https://github.com/sandeepvijayarao09/falcon-stability) · [closed-loop-bps](https://github.com/sandeepvijayarao09/closed-loop-bps) · [spike-edge](https://github.com/sandeepvijayarao09/spike-edge)
+- **LLM evaluation, efficiency and training:** **[evals-portfolio](https://github.com/sandeepvijayarao09/evals-portfolio)** (every system's evaluation, with baselines, CIs and limits) · [rag-from-scratch](https://github.com/sandeepvijayarao09/rag-from-scratch) · [dual-llm-system](https://github.com/sandeepvijayarao09/dual-llm-system) · [DeviceControlSlm](https://github.com/sandeepvijayarao09/DeviceControlSlm) · [vllm-quant-bench](https://github.com/sandeepvijayarao09/vllm-quant-bench) · [attention-variants-bench](https://github.com/sandeepvijayarao09/attention-variants-bench) · [multi-gpu-training-scaling](https://github.com/sandeepvijayarao09/multi-gpu-training-scaling) · [protein-lm-distributed-finetune](https://github.com/sandeepvijayarao09/protein-lm-distributed-finetune) · llm-eval-finetuning (code private)
+- **Agents, grounding and vision:** [browser-computer-use-env](https://github.com/sandeepvijayarao09/browser-computer-use-env) · [screenshot-ui-grounding](https://github.com/sandeepvijayarao09/screenshot-ui-grounding) · [cs6120-provenance](https://github.com/sandeepvijayarao09/cs6120-provenance) · vision-language-grounding (code private)
+
+## Experience
+
+**Work:** Open-source contributor (2026 – present) · Graduate Teaching Assistant, Computer Vision, Generative AI and HCI, Northeastern University San Jose (Sep 2025 – present) · AI Developer, Trominosoft, Hyderabad (Feb 2025 – Aug 2025) · Artificial Intelligence Intern, Infosys Springboard (Sep 2024 – Dec 2024) · Software Engineering Intern, Global Techno Solutions (Jan 2024 – Apr 2024)
+
+**Community:** Core team and event facilitator, GDG Sunnyvale (2026 – present) · Organizer, *Zero to Agent: Oakland*, Vercel Community (Apr 2026) · Creator, ML/AI Zero to Hero (ongoing)
 
 **Tools I use most:** PyTorch · Hugging Face · LoRA/PEFT · vLLM · MLX · LiteRT · Core ML · Swift · Kotlin · Python
