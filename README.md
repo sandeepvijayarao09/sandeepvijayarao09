@@ -1,6 +1,6 @@
 # Sandeep Vijayarao
 
-**Applied AI/ML engineer building products with Edge AI and AI routers, and the evaluations that show what actually works.**
+**Product-minded software engineer, Applied AI.** I find the user problem, decide what to build and what to cut, then build it end to end (on-device models, agents, evals) and measure whether it helped.
 
 I ship AI that runs on the device (iOS, Android and macOS apps), build routers that send each request to the right model, local or cloud, and measure both carefully, including when the answer is "this didn't help." MS CS at Northeastern (May 2027). Apple Swift Student Challenge 2026 winner.
 
