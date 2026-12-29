@@ -2,7 +2,7 @@
 
 **Product-minded software engineer, Applied AI.** I find the user problem, decide what to build and what to cut, then build it end to end (on-device models, agents, evals) and measure whether it helped.
 
-I ship AI that runs on the device (iOS, Android and macOS apps), build routers that send each request to the right model, local or cloud, and measure both carefully, including when the answer is "this didn't help." MS CS at Northeastern (May 2027). Apple Swift Student Challenge 2026 winner.
+I've shipped AI that runs on the device (iOS, Android and macOS apps) and a router that sends each request to the right model, local or cloud. Each one starts from a user problem and ends with an evaluation of whether it solved it, including when the answer is "this didn't help." MS CS at Northeastern (May 2027). Apple Swift Student Challenge 2026 Winner, for Anu.
 
 [Sandeep Vijayarao](https://sandeepvijayarao.com) (portfolio) · [Evals portfolio](https://github.com/sandeepvijayarao09/evals-portfolio) · [LinkedIn](https://www.linkedin.com/in/sandeepvijayarao/) · sandeepvijayarao09@gmail.com
 
